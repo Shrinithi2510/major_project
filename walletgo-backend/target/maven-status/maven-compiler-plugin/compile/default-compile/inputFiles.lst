@@ -1,0 +1,16 @@
+D:\major_project\walletgo-backend\src\main\java\com\walletgo\backend\dto\AuthDtos.java
+D:\major_project\walletgo-backend\src\main\java\com\walletgo\backend\repo\UserRepository.java
+D:\major_project\walletgo-backend\src\main\java\com\walletgo\backend\dto\TransferDtos.java
+D:\major_project\walletgo-backend\src\main\java\com\walletgo\backend\repo\WalletRepository.java
+D:\major_project\walletgo-backend\src\main\java\com\walletgo\backend\controller\AuthController.java
+D:\major_project\walletgo-backend\src\main\java\com\walletgo\backend\controller\WalletController.java
+D:\major_project\walletgo-backend\src\main\java\com\walletgo\backend\model\User.java
+D:\major_project\walletgo-backend\src\main\java\com\walletgo\backend\config\CorsConfig.java
+D:\major_project\walletgo-backend\src\main\java\com\walletgo\backend\model\TxnType.java
+D:\major_project\walletgo-backend\src\main\java\com\walletgo\backend\model\Wallet.java
+D:\major_project\walletgo-backend\src\main\java\com\walletgo\backend\repo\TransactionRepository.java
+D:\major_project\walletgo-backend\src\main\java\com\walletgo\backend\model\Transaction.java
+D:\major_project\walletgo-backend\src\main\java\com\walletgo\backend\service\WalletService.java
+D:\major_project\walletgo-backend\src\main\java\com\walletgo\backend\util\PasswordUtil.java
+D:\major_project\walletgo-backend\src\main\java\com\walletgo\backend\WalletgoBackendApplication.java
+D:\major_project\walletgo-backend\src\main\java\com\walletgo\backend\service\UserService.java
